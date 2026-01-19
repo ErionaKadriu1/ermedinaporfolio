@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ermedina Kadriu Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="page">
+    <!-- BACKGROUND GLOW -->
+    <div class="bg-glow">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="nav">
+      <div class="nav-inner">
+        <a href="#top" class="nav-logo">
+          <img src="images/logooo.png" class="nav-logo-img" alt="Logo" />
+        </a>
+
+        <div class="nav-links">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <a href="files/portfolio.pdf" class="btn btn-primary btn-small">
+          Download Portfolio
+        </a>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+       <main>
+      <!-- HERO -->
+      <section class="section hero" id="top">
+        <div class="hero-left">
+          <div class="badge">
+            <span class="badge-icon">✶</span>
+            <span>Fashion Designer • Creative Director</span>
+          </div>
+
+          <h1 class="hero-title">
+            Modern silhouettes<br />
+            <span class="gradient-text">reimagined with attitude.</span>
+          </h1>
+
+          <p class="hero-subtext">
+            I design bold, minimal and editorial-ready pieces for brands and
+            individuals who want to stand out. From runway collections to custom
+            looks, every garment is crafted with structure, emotion and story.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#work" class="btn btn-primary">View Signature Work</a>
+            <a href="#contact" class="btn btn-outline">Book a Collaboration</a>
+          </div>
+
+          <p class="hero-note">
+            Trusted for runway, editorial &amp; campaign styling in
+            <strong>10+ collections</strong>.
+          </p>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-image"></div>
+        </div>
+      </section>
+
+      <!-- WORK / COLLECTIONS -->
+      <section class="section" id="work">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Selected Work</p>
+            <h2 class="section-title">Signature Collections</h2>
+          </div>
+          <p class="section-desc">
+            A selection of fashion sketches, wedding gowns and bridal couture
+            designed for modern, elegant brides and editorial projects.
+          </p>
+        </div>
+
+      <!-- WORK -->
+    
+
+        <div class="cards">
+          <article class="card clickable" onclick="openGallery('sketches')">
+            <div class="card-image card-image-sketches"></div>
+            <div class="card-body">
+              <p class="card-index">01</p>
+              <h3 class="card-title">Concept Sketches</h3>
+            </div>
+          </article>
+
+          <article class="card clickable" onclick="openGallery('wedding')">
+            <div class="card-image card-image-wedding"></div>
+            <div class="card-body">
+              <p class="card-index">02</p>
+              <h3 class="card-title">Dresses</h3>
+            </div>
+          </article>
+
+          <article class="card clickable" onclick="openGallery('bridal')">
+            <div class="card-image card-image-bridal"></div>
+            <div class="card-body">
+              <p class="card-index">03</p>
+              <h3 class="card-title">Bridal Dresses</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+      <div class="lightbox-backdrop" onclick="closeLightbox()"></div>
+
+      <div class="lightbox-content">
+        <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+
+        <div class="lightbox-image-wrapper">
+          <button class="lightbox-arrow" onclick="prevImage()">‹</button>
+          <img id="lightboxImg" src="" alt="" />
+          <button class="lightbox-arrow" onclick="nextImage()">›</button>
+        </div>
+
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+      </div>
+    </div>
+    <section class="section section-split" id="about">
+      <div class="split-left">
+        <p class="section-eyebrow">About</p>
+        <h2 class="section-title">
+          Building wardrobes that feel like a visual identity.
+        </h2>
+        <p class="section-text">
+          I combine pattern-cutting, fabric research and visual storytelling to
+          create collections that live both on the runway and in real life.
+          Every look is designed to photograph beautifully while staying
+          wearable.
+        </p>
+        <p class="section-text">
+          I’ve collaborated with emerging brands, musicians and creatives to
+          design looks for campaigns, music videos, editorial shoots and
+          red-carpet appearances.
+        </p>
+
+        <div class="chips">
+          <span class="chip">Collection Development</span>
+          <span class="chip">Lookbooks & Styling</span>
+          <span class="chip">Custom Pieces</span>
+          <span class="chip">Creative Direction</span>
+        </div>
+      </div>
+
+      <div class="split-right" id="services">
+        <h3 class="split-title">Services</h3>
+
+        <div class="service-row">
+          <div>
+            <p class="service-title">Runway & Capsule Collections</p>
+            <p class="service-text">
+              Full concept, sketching, fabric curation and fittings.
+            </p>
+          </div>
+          <span class="service-tag">Brand / Labels</span>
+        </div>
+
+        <div class="service-row">
+          <div>
+            <p class="service-title">Editorial & Campaign Styling</p>
+            <p class="service-text">
+              Looks tailored for magazines, campaigns & music videos.
+            </p>
+          </div>
+          <span class="service-tag">Visuals</span>
+        </div>
+
+        <div class="service-row">
+          <div>
+            <p class="service-title">Custom Design</p>
+            <p class="service-text">
+              One-of-one pieces for special events & public appearances.
+            </p>
+          </div>
+          <span class="service-tag">Personal</span>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="section">
+      <div class="contact-layout">
+        <div class="contact-left">
+          <h2 class="contact-title">Let’s design something unforgettable.</h2>
+
+          <p class="contact-text">
+            Share your project, moodboard or idea — I’ll get back with concepts,
+            timelines and possible directions.
+          </p>
+
+          <div class="contact-actions">
+            <a
+              class="btn btn-outline"
+              href="https://mail.google.com/mail/?view=cm&to=erionakadriu1@gmail.com"
+              target="_blank"
+              rel="noopener"
+            >
+              Email
+            </a>
+
+            <a
+              class="btn btn-primary"
+              href="https://www.instagram.com/ermedina_official/"
+              target="_blank"
+              rel="noopener"
+            >
+              Instagram
+            </a>
+
+            <a
+              class="btn btn-outline"
+              href="https://wa.me/38349665495"
+              target="_blank"
+              rel="noopener"
+            >
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-field">
+            <p class="contact-label">Project type</p>
+            <div class="pill-row">
+              <button type="button" class="pill">Collection</button>
+              <button type="button" class="pill">Editorial</button>
+              <button type="button" class="pill">Custom look</button>
+            </div>
+          </div>
+
+          <div class="contact-field">
+            <p class="contact-label">Timeline</p>
+            <div class="pill-row">
+              <button type="button" class="pill">2–4 weeks</button>
+              <button type="button" class="pill">1–3 months</button>
+              <button type="button" class="pill">Flexible</button>
+            </div>
+          </div>
+
+          <div class="contact-field">
+            <p class="contact-label">Budget range</p>
+            <div class="pill-row">
+              <button type="button" class="pill">€500–€1500</button>
+              <button type="button" class="pill">€1500–€3000</button>
+              <button type="button" class="pill">Custom</button>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-full" type="button">
+            Send project details
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      © 2026 Ermedina Kadriu — Fashion Design Portfolio
+    </footer>
+
+    <!-- GALLERY SCRIPT -->
+    <script>
+      const galleries = {
+        sketches: [
+          "images/sketch.jpeg",
+          "images/sketch1.jpeg",
+          "images/sketch2.jpeg",
+          "images/sketch3.jpeg",
+        ],
+        wedding: [
+          "images/weding3.jpeg",
+          "images/weding4.jpeg",
+          "images/weding5.jpeg",
+        ],
+        bridal: [
+          "images/bridal2.jpeg",
+          "images/bridal3.jpeg",
+          "images/bridal4.jpeg",
+        ],
+      };
+
+      let images = [];
+      let index = 0;
+
+      const lightbox = document.getElementById("lightbox");
+      const imgEl = document.getElementById("lightboxImg");
+      const captionEl = document.getElementById("lightboxCaption");
+
+      function openGallery(key) {
+        images = galleries[key];
+        if (!images || images.length === 0) return;
+
+        index = 0;
+        imgEl.src = images[index];
+        captionEl.textContent = `1 / ${images.length}`;
+        lightbox.classList.add("show");
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("show");
+      }
+
+      function nextImage() {
+        index = (index + 1) % images.length;
+        imgEl.src = images[index];
+        captionEl.textContent = `${index + 1} / ${images.length}`;
+      }
+
+      function prevImage() {
+        index = (index - 1 + images.length) % images.length;
+        imgEl.src = images[index];
+        captionEl.textContent = `${index + 1} / ${images.length}`;
+      }
+    </script>
+  </body>
+</html>
